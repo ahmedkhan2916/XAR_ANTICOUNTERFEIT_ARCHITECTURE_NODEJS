@@ -1,0 +1,6 @@
+
+> xar_signature_backend@1.0.0 start
+> node src/app.js
+
+MongoDB Connected
+App started successfully.

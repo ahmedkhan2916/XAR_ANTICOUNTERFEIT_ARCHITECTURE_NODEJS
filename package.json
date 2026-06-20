@@ -1,0 +1,22 @@
+{
+  "name": "xar_signature_backend",
+  "version": "1.0.0",
+  "description": "this Package is for our development based",
+  "license": "ISC",
+  "author": "Ahmed Developer",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test:product": "node src/Tests/product.test.js"
+  },
+  "dependencies": {
+    "axios": "^1.16.0",
+    "canvas": "^3.2.3",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.1",
+    "multer": "^2.1.1",
+    "sharp": "^0.34.5"
+  }
+}
