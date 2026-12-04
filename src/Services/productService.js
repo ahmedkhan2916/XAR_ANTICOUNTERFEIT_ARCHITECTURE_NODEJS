@@ -53,4 +53,6 @@ export async function createProduct({ productId, tenantId }) {
   });
 
   return product;
+
+  
 }

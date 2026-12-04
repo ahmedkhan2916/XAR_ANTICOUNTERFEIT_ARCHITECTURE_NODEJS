@@ -1,2 +1,9 @@
 # Ignore a specific folder and all its contents (add trailing slash)
+
+
+
 node_modules/
+.env
+.env.*
+!.env.example
+*.log
